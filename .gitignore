@@ -1,9 +1,6 @@
-output
-output.bak
+/output/
+/.spago/
 /.purmeta/
+/spago.lock
+/vendor/
 .DS_Store
-.spago
-.cache
-
-.psc-ide-port
-/scratch_test.php
